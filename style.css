@@ -1,0 +1,216 @@
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+
+body{
+    background-color:#1E2020 ;
+}
+
+
+.luly{
+    display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  background-color: rgb(252, 244, 244);
+  color: rgb(0, 0, 0);
+font-family: 'Segoe UI', Arial, sans-serif;
+position: sticky;
+;
+}
+
+nav a:hover {
+  color: #14b8a6;
+  list-style: none
+}
+ .logo {
+  font-size: 24px;
+  font-weight: bold;
+  list-style-type: none ;
+}
+
+.menu {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+}
+
+
+.menu li:hover {
+  color: #3498db;
+}
+
+.elerica{
+    width: 100%;
+    min-height: 100vh;
+    background-image: url(ditarra.jpg);
+    background-position:center;
+    background-size: cover;
+    display: flex;
+   align-items: center;
+    justify-content: center;
+}
+
+form{
+  background-color: #eceaea;
+  width: 90%;
+  max-width: 600px;
+  height: 60px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  padding-right: 28px;
+  padding-right: 10px;
+}
+
+form input{
+  font-size: 18px;
+  flex: 1;
+  border: 0;
+  outline: 0;
+  background-color: transparent;
+}
+
+form button{
+  background-color:#5f5feb ;
+  border: 0;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.I {
+  font-size: 18px;
+  width: 90%;
+  height: auto;
+   border-radius: 50%;
+}
+
+
+.oline{
+    font-size: 24px;
+    font-weight: bold;
+    display: grid;
+grid-template-columns: 1fr 1fr 1fr  ;
+gap: 10px;
+}
+
+
+.im{
+display: flex;
+flex-wrap: wrap;
+align-content: flex-start;
+
+
+}
+
+a{
+  text-decoration: none;
+  color: #161313;
+}
+
+.ae{
+   text-decoration: none;
+  color: #d6cfcf;
+}
+
+.bon{
+width: 239px;
+height: 239px;
+list-style: none;
+  margin: 5px;
+  padding: 10px;
+  border-radius: 50%;
+  display: flex;
+  gap: 32px;
+
+}
+
+
+.fatu{
+display: flex;
+justify-content: center;
+color: #e0dede;
+font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+
+.Faborita{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 30px;
+}
+
+.Faborita div{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ux{
+display: flex;
+flex-wrap: wrap;
+align-content: flex-start;
+}
+
+.xu{
+  display: flex;
+flex-wrap: wrap;
+align-content: flex-start;
+}
+
+.bon1{
+  width: 640px;
+  height: auto;
+}
+
+
+.sider-container{
+  width: 640px;
+  height: auto;
+  margin: 200px auto 0;
+  overflow: hidden;
+}
+
+.sider-container ul{  
+list-style: none;
+display: flex;
+animation: movimiento_slider 16s infinite alternate ease-in-out;
+
+}
+
+@keyframes movimiento_slider{
+
+  0%{ transform: translateX(0%);}
+  20%{ transform: translateX(0%);}
+
+  25%{ transform: translateX(-100%);}
+  45%{ transform: translateX(-100%);}
+
+50%{ transform: translateX(-200%);}
+  70%{ transform: translateX(-200%);}
+
+75%{ transform: translateX(-300%);}
+100%{ transform: translateX(-300%);}
+
+
+}
+
+.k1{
+ display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  background-color: rgb(3, 3, 3);
+  color: #eceaea;
+font-family: 'Segoe UI', Arial, sans-serif;
+position: sticky;
+
+}
+
+
+
+
